@@ -95,14 +95,14 @@ does not exist.
 Here the fraction value refers to the ‘fraction’ parameter that is passed to the callback. If I can be bothered I might make a diagram for this later, but if the above description is not clear just remember the common cases:
 
 *To find only the closest intersection:
-.* return the fraction value from the callback
-.* use the most recent intersection as the result
+⋅⋅* return the fraction value from the callback
+⋅⋅* use the most recent intersection as the result
 *To find all intersections along the ray:
-.* return 1 from the callback
-.* store the intersections in a list
+⋅⋅* return 1 from the callback
+⋅⋅* store the intersections in a list
 *To simply find if the ray hits anything:
-.* if you get a callback, something was hit (but it may not be the closest)
-.* return 0 from the callback for efficiency
+⋅⋅* if you get a callback, something was hit (but it may not be the closest)
+⋅⋅* return 0 from the callback for efficiency
 
 #Forces and Impulses
 You can apply forces, torques, and impulses to a body. When you apply a force or an impulse, you provide a world point where the load is applied. This often results in a torque about the center of mass.
