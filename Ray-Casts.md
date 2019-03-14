@@ -1,4 +1,5 @@
-#Ray Casts
+# Ray Casts
+
 You can use ray casts to do line-of-sight checks, fire guns, etc. You perform a ray cast by implementing a callback class and providing the start and end points. The world class calls your class with each fixture hit by the ray. Your callback is provided with the fixture, the point of intersection, the unit normal vector,and the fractional distance along the ray.You cannot make any assumptions about the order of the callbacks.
 You control the continuation of the ray cast by returning a fraction. Returning a fraction of zero indicates the ray cast should be terminated. A fraction of one indicates the ray cast should continue as if no hit occurred. If you return the fraction from the argument list, the ray will be clipped to the current intersection point. So you can ray cast any shape, ray cast all shapes, or ray cast the closest shape by returning the appropriate fraction.
 You may also return of fraction of -1 to filter the fixture. Then the ray cast will proceed as if the fixture does not exist.
@@ -9,7 +10,8 @@ The Radar the tank has is a bit advanced, it knows immediately when enemies ente
 
 We will use Ray Casting to simulate the radar wave. it turns around and around. it the ray hits/touches helicopter , it then gets helicopter’s position, otherwise it lost tracking of the helicopter.
 
-#Tank with Radar
+# Tank with Radar
+
 First we need to define a sweeping vector ,it’s center is located at the tank’s center ,each time it turn 2.5 degree.
 
 ```java
